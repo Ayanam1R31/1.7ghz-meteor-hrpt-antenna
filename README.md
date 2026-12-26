@@ -6,7 +6,7 @@ This is a helicone (a helix antenna sitting in a cone) for downloading full reso
 
 It's the 1.7 GHz antenna from my [RadAround paper](https://arxiv.org/abs/2511.11392). In the test chamber it got 14 dBi with a beam about 40° wide, so you can point it by hand. That was with fine steel mesh. Chicken wire has bigger holes, so expect a bit less.
 
-CAD file: [1.7ghz Antenna.step](1.7ghz%20Antenna.step)
+Files: [STLs for printing](stl) and the CAD, [1.7ghz Antenna.step](1.7ghz%20Antenna.step)
 
 ## What you need
 
@@ -39,15 +39,16 @@ If you want more room, the next cheapest I'd get is the [Airspy Mini](https://ai
 
 ### 1. Print the frame
 
-**Scale it to 10% first.** The STEP file comes in 10 times too big. When it's right, the base is 150 mm across and the helix support is 170 mm tall.
+Print these from the [stl](stl) folder. They're already the right size and laid flat, and they all fit on a 220 mm bed.
 
-Print:
-- 1 `Base`
-- 1 `helix_support_6.5T_1.7_Ghz`
-- 8 `Upper_ring_support_x8` (the spokes)
-- 8 `Upper_ring_x8` (the outer ring)
+- 1 [base.stl](stl/base.stl)
+- 1 [helix_support.stl](stl/helix_support.stl)
+- 8 [spoke_x8.stl](stl/spoke_x8.stl)
+- 8 [outer_ring_x8.stl](stl/outer_ring_x8.stl)
 
-I used PETG. If your slicer won't open the STEP, open it in Fusion and export STLs.
+I used PETG.
+
+If you use the STEP file instead, **scale it to 10%**, it comes in 10 times too big. When it's right, the base is 150 mm across and the helix support is 170 mm tall.
 
 ### 2. Make the bottom reflector
 
