@@ -6,6 +6,8 @@ This is a helicone (a helix antenna sitting in a cone) for downloading full reso
 
 It's the 1.7 GHz antenna from my [RadAround paper](https://arxiv.org/abs/2511.11392). In the test chamber it got 14 dBi with a beam about 40° wide, so you can point it by hand. That was with fine steel mesh. Chicken wire has bigger holes, so expect a bit less.
 
+**Only have an RTL-SDR and the dipole it came with?** Start with [this page](DIPOLE.md) instead. It gets you Meteor pictures on 137 MHz without building anything.
+
 Files: [STLs for printing](stl) and the CAD, [1.7ghz Antenna.step](1.7ghz%20Antenna.step)
 
 ## What you need
