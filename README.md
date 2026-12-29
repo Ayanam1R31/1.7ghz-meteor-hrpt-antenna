@@ -10,6 +10,8 @@ It's the 1.7 GHz antenna from my [RadAround paper](https://arxiv.org/abs/2511.11
 
 Files: [STLs for printing](stl) and the CAD, [1.7ghz Antenna.step](1.7ghz%20Antenna.step)
 
+I also put my [2.4 GHz antenna](2.4ghz) in here. It's a separate antenna and isn't for Meteor.
+
 ## What you need
 
 **For the antenna**
